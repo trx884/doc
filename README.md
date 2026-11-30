@@ -1,2 +1,1 @@
-# doc
-download: sha256:e34fe30957f77e2bc4bc74e1a61519985be3b64c58ca40155675228236d82b47
+download: (here)https://github.com/trx884/doc/releases/tag/d
